@@ -79,8 +79,6 @@ The directory should contain:
 - `evaluate_performance.py` - Use the modified version from this repository
 - Other example files
 
-**Note:** Submission results (trained model, detections, and results) are located in `submission_results_files/` directory.
-
 ## Reproducing Results
 
 ### Step 1: Verify Data Structure

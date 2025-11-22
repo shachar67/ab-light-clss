@@ -26,8 +26,6 @@ python assignment_files/evaluate_performance.py \
 
 ## Architecture
 
-The codebase follows **Single Responsibility Principle** with modular components:
-
 ```
 models/          # Model components (YOLO, classifier)
 utils/           # Utilities (config, validation, logging, checkpoint)
@@ -90,6 +88,8 @@ flowchart LR
 - **Feature-based Classification**: ~50K parameters, shares computation
 - **Mixed Precision**: 2x faster training with AMP
 - **ROI Align**: Efficient batched feature extraction
+
+**Note:** Submission results (trained model, detections, and results) are located in `submission_results_files/` directory - tagged for either layer 5 or layer 9 as features for the classification head. Results are similar so it's a choice between edge perfomance and scalability/generalizability.
 
 ## Project Structure
 
@@ -193,7 +193,6 @@ Core dependencies:
 ## Documentation
 
 - `INSTALLATION.md` - Setup and installation instructions
-- `assignment_files/docs/` - Additional documentation (architecture, quick reference)
 
 ## Design Principles
 
