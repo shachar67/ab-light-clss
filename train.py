@@ -148,6 +148,7 @@ def main(train_args):
                     'use_adapter': train_args.use_adapter,
                     'adapter_reduction': train_args.adapter_reduction,
                     'optimal_threshold': best_threshold,
+                    'feature_layer_idx': yolo_extractor.feature_layer_idx,
                 }
                 metrics = {
                     'train_loss': train_loss,
@@ -182,6 +183,7 @@ def main(train_args):
         'use_adapter': train_args.use_adapter,
         'adapter_reduction': train_args.adapter_reduction,
         'optimal_threshold': optimal_threshold,
+        'feature_layer_idx': yolo_extractor.feature_layer_idx,
     }
     last_metrics = {
         'train_loss': train_loss,

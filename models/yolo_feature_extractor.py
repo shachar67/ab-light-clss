@@ -15,8 +15,8 @@ logger = setup_logger(__name__)
 class YOLOFeatureExtractor(nn.Module):
     
     def __init__(self, yolo_model_path: str = 'yolov8n.pt',
-                 feature_layer_idx: int = 9,
-                 traffic_light_id: int = 9,
+                 feature_layer_idx: int = ModelConstants.DEFAULT_FEATURE_LAYER_IDX,
+                 traffic_light_id: int = ModelConstants.TRAFFIC_LIGHT_COCO_ID,
                  roi_output_size: Tuple[int, int] = None,
                  use_adapter: bool = False,
                  adapter_reduction: int = 4):

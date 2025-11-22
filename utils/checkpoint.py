@@ -58,6 +58,7 @@ def save_checkpoint(
             'use_adapter': config.get('use_adapter', False),
             'adapter_reduction': config.get('adapter_reduction', 4),
             'optimal_threshold': config.get('optimal_threshold', 0.5),
+            'feature_layer_idx': config.get('feature_layer_idx', ModelConstants.DEFAULT_FEATURE_LAYER_IDX),
         },
     }
     
@@ -100,11 +101,13 @@ def load_model_from_checkpoint(
     dropout_rate = ckpt_config.get('dropout', 0.3)
     use_adapter = ckpt_config.get('use_adapter', False)
     adapter_reduction = ckpt_config.get('adapter_reduction', 4)
+    feature_layer_idx = ckpt_config.get('feature_layer_idx', ModelConstants.DEFAULT_FEATURE_LAYER_IDX)
     
     yolo_extractor = YOLOFeatureExtractor(
         yolo_model_path=yolo_model_path,
         use_adapter=use_adapter,
-        adapter_reduction=adapter_reduction
+        adapter_reduction=adapter_reduction,
+        feature_layer_idx=feature_layer_idx
     ).to(device)
     
     classifier = TrafficLightClassifier(
