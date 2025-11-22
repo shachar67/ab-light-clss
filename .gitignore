@@ -1,0 +1,23 @@
+# Assignment files - ignore all except evaluation script and README
+assignment_files/*
+!assignment_files/evaluate_performance.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*/__pycache__/
+
+# YOLOv8 downloaded weights (keep for local use)
+yolov8*.pt
+
+prediction_images/
+
+#sw testing results
+test_results/
+
+# IDEs
+.vscode/
+.idea/

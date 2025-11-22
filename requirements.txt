@@ -1,0 +1,25 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+
+# YOLOv8 and Ultralytics
+ultralytics>=8.0.0
+
+# Image processing
+Pillow>=9.0.0
+opencv-python>=4.7.0
+
+# Data processing and utilities
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Progress bars and visualization
+tqdm>=4.65.0
+matplotlib>=3.7.0
+
+# Metrics and evaluation
+scikit-learn>=1.2.0
+
+# Other utilities
+PyYAML>=6.0
+

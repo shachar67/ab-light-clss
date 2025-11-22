@@ -1,0 +1,84 @@
+{
+    "train": {
+        "image_count": 207,
+        "total_traffic_lights": 247,
+        "class_distribution": {
+            "GREEN": 161,
+            "RED": 86
+        },
+        "class_percentages": {
+            "GREEN": "65.18%",
+            "RED": "34.82%"
+        },
+        "lights_per_image": {
+            "mean": 1.1932367149758454,
+            "std": 0.4299788299527851,
+            "max": 3
+        },
+        "box_statistics": {
+            "mean_width": 0.14525751323575212,
+            "mean_height": 0.07296208346309563,
+            "mean_area": 0.013827051653870109
+        },
+        "box_size_categories": {
+            "small": 148,
+            "medium": 86,
+            "large": 13
+        },
+        "image_statistics": {
+            "mean_width": 416.0,
+            "mean_height": 416.0,
+            "std_width": 0.0,
+            "std_height": 0.0,
+            "min_size": [
+                416,
+                416
+            ],
+            "max_size": [
+                416,
+                416
+            ]
+        }
+    },
+    "test": {
+        "image_count": 56,
+        "total_traffic_lights": 69,
+        "class_distribution": {
+            "GREEN": 44,
+            "RED": 25
+        },
+        "class_percentages": {
+            "GREEN": "63.77%",
+            "RED": "36.23%"
+        },
+        "lights_per_image": {
+            "mean": 1.2321428571428572,
+            "std": 0.4625654945353078,
+            "max": 3
+        },
+        "box_statistics": {
+            "mean_width": 0.1463210702341137,
+            "mean_height": 0.07878692865105906,
+            "mean_area": 0.014942741999238913
+        },
+        "box_size_categories": {
+            "small": 37,
+            "medium": 28,
+            "large": 4
+        },
+        "image_statistics": {
+            "mean_width": 416.0,
+            "mean_height": 416.0,
+            "std_width": 0.0,
+            "std_height": 0.0,
+            "min_size": [
+                416,
+                416
+            ],
+            "max_size": [
+                416,
+                416
+            ]
+        }
+    }
+}

@@ -1,0 +1,65 @@
+2025-11-22 14:33:34 - __main__ - INFO - ================================================================================
+2025-11-22 14:33:34 - __main__ - INFO - Traffic Light Color Classifier Training
+2025-11-22 14:33:34 - __main__ - INFO - ================================================================================
+2025-11-22 14:33:35 - __main__ - INFO - Device: cuda
+2025-11-22 14:33:35 - __main__ - INFO - GPU: NVIDIA T500
+2025-11-22 14:33:52 - __main__ - INFO - Class counts: GREEN=121, RED=72
+2025-11-22 14:33:52 - __main__ - INFO - Class weights: GREEN=0.3731, RED=0.6269
+2025-11-22 14:33:52 - __main__ - INFO - Using separate learning rates: classifier=0.01, adapter=0.0001
+2025-11-22 14:33:52 - __main__ - INFO - Starting training for 30 epochs
+2025-11-22 14:33:52 - __main__ - INFO - Mixed precision: True
+2025-11-22 14:33:52 - __main__ - INFO - ================================================================================
+2025-11-22 14:34:04 - __main__ - INFO - Epoch 1/30 - Train Loss: 1.6044, Train Acc: 45.08%
+2025-11-22 14:34:16 - __main__ - INFO - Epoch 2/30 - Train Loss: 0.9156, Train Acc: 50.78%
+2025-11-22 14:34:29 - __main__ - INFO - Epoch 3/30 - Train Loss: 0.8700, Train Acc: 54.92%
+2025-11-22 14:34:41 - __main__ - INFO - Epoch 4/30 - Train Loss: 0.8182, Train Acc: 65.80%
+2025-11-22 14:34:53 - __main__ - INFO - Epoch 5/30 - Train Loss: 0.8852, Train Acc: 55.44%
+2025-11-22 14:35:09 - __main__ - INFO - Val Loss: 0.7456, Val Acc: 53.70%, Precision: 0.359, Recall: 1.000
+2025-11-22 14:35:10 - __main__ - INFO - [BEST] Saved best model (val acc: 53.70%, thresh: 0.600)
+2025-11-22 14:35:22 - __main__ - INFO - Epoch 6/30 - Train Loss: 0.7799, Train Acc: 64.77%
+2025-11-22 14:35:35 - __main__ - INFO - Epoch 7/30 - Train Loss: 0.8127, Train Acc: 64.77%
+2025-11-22 14:35:47 - __main__ - INFO - Epoch 8/30 - Train Loss: 0.7546, Train Acc: 64.77%
+2025-11-22 14:35:59 - __main__ - INFO - Epoch 9/30 - Train Loss: 0.7817, Train Acc: 68.91%
+2025-11-22 14:36:12 - __main__ - INFO - Epoch 10/30 - Train Loss: 0.7101, Train Acc: 72.54%
+2025-11-22 14:36:13 - __main__ - INFO - Val Loss: 0.5101, Val Acc: 87.04%, Precision: 0.769, Recall: 0.714
+2025-11-22 14:36:15 - __main__ - INFO - [BEST] Saved best model (val acc: 87.04%, thresh: 0.550)
+2025-11-22 14:36:28 - __main__ - INFO - Epoch 11/30 - Train Loss: 0.7700, Train Acc: 65.80%
+2025-11-22 14:36:53 - __main__ - INFO - Epoch 12/30 - Train Loss: 0.7258, Train Acc: 67.88%
+2025-11-22 14:37:14 - __main__ - INFO - Epoch 13/30 - Train Loss: 0.6316, Train Acc: 73.06%
+2025-11-22 14:37:39 - __main__ - INFO - Epoch 14/30 - Train Loss: 0.6472, Train Acc: 77.20%
+2025-11-22 14:38:03 - __main__ - INFO - Epoch 15/30 - Train Loss: 0.7117, Train Acc: 66.32%
+2025-11-22 14:38:09 - __main__ - INFO - Val Loss: 0.6855, Val Acc: 74.07%, Precision: 0.500, Recall: 0.857
+2025-11-22 14:38:36 - __main__ - INFO - Epoch 16/30 - Train Loss: 0.6374, Train Acc: 77.72%
+2025-11-22 14:38:59 - __main__ - INFO - Epoch 17/30 - Train Loss: 0.7216, Train Acc: 73.58%
+2025-11-22 14:39:24 - __main__ - INFO - Epoch 18/30 - Train Loss: 0.6864, Train Acc: 74.09%
+2025-11-22 14:39:54 - __main__ - INFO - Epoch 19/30 - Train Loss: 0.6485, Train Acc: 70.47%
+2025-11-22 14:40:15 - __main__ - INFO - Epoch 20/30 - Train Loss: 0.4892, Train Acc: 82.38%
+2025-11-22 14:40:18 - __main__ - INFO - Val Loss: 0.3542, Val Acc: 88.89%, Precision: 0.750, Recall: 0.857
+2025-11-22 14:40:20 - __main__ - INFO - [BEST] Saved best model (val acc: 88.89%, thresh: 0.700)
+2025-11-22 14:40:46 - __main__ - INFO - Epoch 21/30 - Train Loss: 0.6155, Train Acc: 74.09%
+2025-11-22 14:41:07 - __main__ - INFO - Epoch 22/30 - Train Loss: 0.6669, Train Acc: 69.95%
+2025-11-22 14:41:28 - __main__ - INFO - Epoch 23/30 - Train Loss: 0.7282, Train Acc: 61.14%
+2025-11-22 14:41:53 - __main__ - INFO - Epoch 24/30 - Train Loss: 0.7106, Train Acc: 68.39%
+2025-11-22 14:42:16 - __main__ - INFO - Epoch 25/30 - Train Loss: 0.7001, Train Acc: 69.95%
+2025-11-22 14:42:19 - __main__ - INFO - Val Loss: 0.4814, Val Acc: 87.04%, Precision: 0.667, Recall: 1.000
+2025-11-22 14:42:44 - __main__ - INFO - Epoch 26/30 - Train Loss: 0.6368, Train Acc: 68.91%
+2025-11-22 14:43:09 - __main__ - INFO - Epoch 27/30 - Train Loss: 0.6170, Train Acc: 80.31%
+2025-11-22 14:43:32 - __main__ - INFO - Epoch 28/30 - Train Loss: 0.6155, Train Acc: 78.24%
+2025-11-22 14:44:01 - __main__ - INFO - Epoch 29/30 - Train Loss: 0.5427, Train Acc: 77.20%
+2025-11-22 14:44:29 - __main__ - INFO - Epoch 30/30 - Train Loss: 0.6572, Train Acc: 65.80%
+2025-11-22 14:44:32 - __main__ - INFO - Val Loss: 0.6018, Val Acc: 74.07%, Precision: 0.500, Recall: 0.929
+2025-11-22 14:44:32 - __main__ - INFO - ================================================================================
+2025-11-22 14:44:32 - __main__ - INFO - Calibrating optimal threshold on validation set...
+2025-11-22 14:44:37 - __main__ - INFO - Optimal threshold: 0.550 (F1=0.6667)
+2025-11-22 14:44:37 - __main__ - INFO - ================================================================================
+2025-11-22 14:44:37 - __main__ - INFO - Saving last epoch model...
+2025-11-22 14:44:37 - __main__ - INFO - [LAST] Saved last model (epoch 30)
+2025-11-22 14:44:37 - __main__ - INFO - ================================================================================
+2025-11-22 14:44:37 - __main__ - INFO - Training Complete!
+2025-11-22 14:44:37 - __main__ - INFO - Time: 10.75 min
+2025-11-22 14:44:37 - __main__ - INFO - Best val accuracy: 88.89% (epoch 20)
+2025-11-22 14:44:37 - __main__ - INFO - Optimal threshold: 0.550
+2025-11-22 14:44:37 - __main__ - INFO - Models saved:
+2025-11-22 14:44:37 - __main__ - INFO -   - model.pt: C:\projects\ab-light-clss\checkpoints\model.pt (best model)
+2025-11-22 14:44:37 - __main__ - INFO -   - last.pt:  C:\projects\ab-light-clss\checkpoints\last.pt (final epoch)
+2025-11-22 14:44:37 - __main__ - INFO - ================================================================================
